@@ -16,12 +16,12 @@ export interface NavItem {
 export const NAV_GROUPS: NavItem[][] = [
   [
     { id: "inicio", label: "Início", icon: "home" },
-    { id: "conexoes", label: "Conexões", icon: "plug", step: "Passo 2" },
+    { id: "conexoes", label: "Conexões", icon: "plug" },
   ],
   [
     { id: "editor", label: "Editor SQL", icon: "terminal" },
-    { id: "dados", label: "Dados", icon: "grid", step: "Passo 2" },
-    { id: "estrutura", label: "Estrutura", icon: "structure", step: "Passo 2" },
+    { id: "dados", label: "Dados", icon: "grid" },
+    { id: "estrutura", label: "Estrutura", icon: "structure" },
     { id: "diagramas", label: "Diagramas", icon: "diagram", step: "Depois do passo 4" },
   ],
   [

@@ -18,3 +18,16 @@ tauri-build = { version = "2", features = [] }
 tauri = { version = "2", features = [] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "net", "time"] }
+tokio-util = { version = "0.7", features = ["compat"] }
+futures-util = "0.3"
+thiserror = "2"
+chrono = "0.4"
+uuid = { version = "1", features = ["v4"] }
+native-tls = "0.2"
+tokio-postgres = "0.7"
+postgres-native-tls = "0.5"
+mysql_async = { version = "0.37", default-features = false, features = ["minimal-rust", "native-tls-tls"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
+tiberius = { version = "0.13", default-features = false, features = ["tds80", "native-tls", "chrono"] }
+tauri-plugin-dialog = "2"

@@ -47,6 +47,10 @@ jobs:
       - name: Verificar tipos
         run: npm run typecheck
 
+      - name: Testes do backend
+        working-directory: src-tauri
+        run: cargo test
+
       - name: Gerar instaladores
         run: npx tauri build
 
